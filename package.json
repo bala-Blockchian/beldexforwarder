@@ -1,0 +1,22 @@
+{
+  "name": "autobeldex",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "db:generate": "bunx prisma generate",
+    "db:migrate": "bunx prisma migrate dev",
+    "db:push": "bunx prisma db push",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@bdxi/beldex-app-bridge": "^3.0.2",
+    "@prisma/client": "6.19.3"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "prisma": "6.19.3",
+    "typescript": "^5.7.3"
+  }
+}
